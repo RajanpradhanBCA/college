@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School of Computer Sciences | OUTR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header id="brand">
+        <img src="Odisha_University_of_Technology_and_Research_Logo.png" alt="OUTR logo">
+        <div id="brandText">
+            <p id="nameOr" lang="or"></p>
+            <h1 id="nameEn"></h1>
+            <p id="nameTag"></p>
+        </div>
+        
+    </header>
+
+    <nav id="navwrap" aria-label="Main navigation">
+        <div id="navInner">
+            <a href="#about" class="nav-brand">School of Computer Sciences</a>
+            <button id="menuBtn" aria-expanded="false" aria-label="Toggle navigation">&#9776; Menu</button>
+            <div id="navLinksWrap">
+                <ul id="subLinks"></ul>
+                <div id="navAuth">
+                    <button id="loginBtn" class="auth-nav-btn login" type="button">Login</button>
+                    <button id="registerBtn" class="auth-nav-btn register" type="button">Register</button>
+                    <div id="userProfile" class="user-profile" style="display:none;">
+                        <button id="userChipBtn" class="user-chip" type="button" aria-haspopup="true" aria-expanded="false" title="Account Menu">
+                            <span id="userAvatar" class="user-avatar">🎓</span>
+                            <span class="user-text">
+                                <strong id="userNameDisplay" class="user-name">Student</strong>
+                                <small id="userRoleTag" class="user-role-badge">Student</small>
+                            </span>
+                            <span class="user-caret">&#9662;</span>
+                        </button>
+                        <div id="userDropdown" class="user-dropdown">
+                            <div class="user-drop-header">
+                                <div class="drop-avatar-wrap">
+                                    <span id="dropAvatarLarge" class="drop-avatar-lg">🎓</span>
+                                </div>
+                                <div class="drop-details">
+                                    <strong id="dropUserName">Student</strong>
+                                    <span id="dropUserMeta">ID</span>
+                                    <small id="dropUserRole" class="drop-badge">Student Portal</small>
+                                </div>
+                            </div>
+                            <div class="user-drop-menu">
+                                <a href="#syllabus" class="drop-item"><span></span> My Syllabus</a>
+                                <a href="#people" class="drop-item"><span></span> Department Faculty</a>
+                                <a href="#programmes" class="drop-item"><span></span> Academic Programmes</a>
+                                <a href="#contact" class="drop-item"><span></span> Support & Contact</a>
+                            </div>
+                            <div class="user-drop-footer">
+                                <button id="logoutBtn" class="btn-logout" type="button">
+                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M16 13v-2H7V8l-5 4 5 4v-3h9zM20 3H10c-1.1 0-2 .9-2 2v4h2V5h10v14H10v-4H8v4c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>
+                                    Sign Out
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <div id="memberBanner" class="member-banner" style="display:none;">
+        <div class="member-banner-inner">
+            <div class="member-greeting-wrap">
+                <span class="member-dot"></span>
+                <span id="memberBannerGreeting" class="member-greeting-text"></span>
+            </div>
+            <div class="member-banner-actions">
+                <span id="memberBannerTag" class="member-tag">Active Portal</span>
+                <button id="memberLogoutBtn" class="member-signout-btn" type="button">Sign Out</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTICE TICKER SECTION (Scrolling announcements like outr.ac.in) -->
+    <section id="noticeSection" class="notice-ticker-wrap" aria-label="Latest University Notices">
+        <div class="notice-label">
+            
+            <span class="notice-title">NOTICES</span>
+            <span class="notice-live-badge">NEW</span>
+        </div>
+        <div class="notice-marquee-wrap">
+            <marquee id="noticeMarquee" behavior="scroll" direction="left" scrollamount="5" scrolldelay="20" truespeed="true" onmouseover="this.stop();" onmouseout="this.start();">
+                <span id="noticeTrack" class="notice-track"></span>
+            </marquee>
+        </div>
+        <button id="viewAllNoticesBtn" class="notice-all-btn" type="button" aria-haspopup="dialog">View All &rsaquo;</button>
+    </section>
+
+    <p id="errorText" class="error-msg" style="display:none;"></p>
+
+    <main id="main">
+
+        <section id="hero" aria-roledescription="carousel">
+            <div id="heroBg1" class="hero-bg on"></div>
+            <div id="heroBg2" class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div id="heroSlides"></div>
+            <div id="heroCtl">
+                <button id="hPrev" aria-label="Previous">&lsaquo;</button>
+                <ol id="heroDots"></ol>
+                <button id="hNext" aria-label="Next">&rsaquo;</button>
+            </div>  
+            <!-- <div id="heroPhotoCaption" class="hero-caption"></div> -->
+        </section>
+
+        <section id="stats"><dl id="statList"></dl></section>
+
+        <section id="about" class="sec two">
+            <div>
+                <p class="eyebrow">Who we are</p>
+                <h2>About the School</h2>
+                <p id="aboutText" class="lead"></p>
+                <blockquote id="visionQuote"></blockquote>
+            </div>
+            <div class="factbox">
+                <h3>At a glance</h3>
+                <dl id="factList"></dl>
+            </div>
+        </section>
+
+        <section id="desk" class="sec">
+            <p class="eyebrow">Leadership</p>
+            <h2>Executive Desk</h2>
+            <ul id="deskList" class="people"></ul>
+        </section>
+
+
+        <section id="vision" class="dark">
+            <div class="sec">
+                <p class="eyebrow light">Our purpose</p>
+                <h2>Mission, Vision, Core Values, Goals</h2>
+                <ol id="valueList" class="steps"></ol>
+                <div id="mvText" class="two"></div>
+            </div>
+        </section>
+
+
+        <section id="programmes" class="sec">
+            <p class="eyebrow">Academics</p>
+            <h2>Programmes Offered</h2>
+            <div class="tablewrap"><table id="progTable"></table></div>
+        </section>
+
+        <section id="syllabus" class="sec">
+            <p class="eyebrow">Curriculum</p>
+            <h2>Syllabus</h2>
+            <div id="courseList"></div>
+            <p class="more">Official syllabus: <a href="https://www.outr.ac.in/syllabus-1" target="_blank" rel="noopener">outr.ac.in/syllabus-1</a></p>
+        </section>
+
+        <section id="people" class="sec">
+            <p class="eyebrow">Our people</p>
+            <h2>Faculty of the School</h2>
+            <p id="facultyCount" class="lead"></p>
+            <div id="facultyGroups"></div>
+        </section>
+
+
+        <section id="explore" class="sec">
+            <p class="eyebrow">Beyond the classroom</p>
+            <h2>Explore the School</h2>
+            <dl id="exploreList" class="dlist"></dl>
+        </section>
+
+
+        <section id="recruiters" class="cream">
+            <div class="sec">
+                <p class="eyebrow">Placements</p>
+                <h2>Top Recruiters</h2>
+                <div class="marquee"><ul id="recTrack"></ul></div>
+                <div class="two linkcols">
+                    <div>
+                        <h3>Government &amp; Regulatory</h3>
+                        <ul id="govList" class="linklist"></ul>
+                    </div>
+                    <div>
+                        <h3>Important Portals</h3>
+                        <ul id="impList" class="linklist"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="sec two">
+            <div>
+                <p class="eyebrow">Get in touch</p>
+                <h2>Contact</h2>
+                <address id="contactInfo"></address>
+                <h3>Messages sent from this browser</h3>
+                <ul id="messageList" class="msgs"></ul>
+            </div>
+            <form id="contactForm" novalidate>
+                <label>Name <input type="text" id="cName"></label>
+                <label>Email <input type="email" id="cEmail"></label>
+                <label>Message <textarea id="cMsg" rows="5"></textarea></label>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="formStatus" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div id="footTop">
+            <div>
+                <h3>OUTR</h3>
+                <p id="footAbout"></p>
+                <ul id="social" class="chips"></ul>
+            </div>
+            <div id="footCols"></div>
+            <div>
+                <h3>Find Us</h3>
+                <iframe title="Map" loading="lazy"
+                    src="https://www.google.com/maps?q=Odisha+University+of+Technology+and+Research+Bhubaneswar&output=embed"></iframe>
+                <address id="footAddr"></address>
+            </div>
+        </div>
+        <div id="footBottom">
+            <span id="visits"></span>
+            <span>&copy; 2026 Odisha University of Technology and Research</span>
+        </div>
+    </footer>
+
+    <!-- AUTH MODAL (Login & Register for Student and Professor) -->
+    <div id="authModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button id="modalClose" class="modal-close" type="button" aria-label="Close dialog">&times;</button>
+            
+            <div class="modal-tabs">
+                <button type="button" id="tabLogin" class="tab-btn active">Login</button>
+                <button type="button" id="tabRegister" class="tab-btn">Register</button>
+            </div>
+
+            <!-- Role Selector: Student vs Professor -->
+            <div class="role-selector-wrap">
+                <span class="role-lead">Select your role:</span>
+                <div class="role-cards">
+                    <label class="role-card active" id="roleCardStudent">
+                        <input type="radio" name="authRole" value="student" checked>
+                      
+                        <div class="role-meta">
+                            <strong>Student</strong>
+                            <small>Enrolled Student</small>
+                        </div>
+                    </label>
+                    <label class="role-card" id="roleCardProfessor">
+                        <input type="radio" name="authRole" value="professor">
+                        
+                        <div class="role-meta">
+                            <strong>Professor</strong>
+                            <small>Faculty & Research</small>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="formLogin" class="auth-form" novalidate>
+                <div class="form-group">
+                    <label id="lblLoginId" for="loginId">Student Roll No / Registration No</label>
+                    <input type="text" id="loginId" placeholder="e.g. 23MCA01" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="loginPass">Password</label>
+                    <input type="password" id="loginPass" placeholder="Enter your password" required autocomplete="current-password">
+                </div>
+                <div class="form-row-between">
+                    <label class="chk-label"><input type="checkbox" id="loginRemember" checked> Remember me</label>
+                    <a href="#" id="forgotPassLink" class="text-link">Need help?</a>
+                </div>
+                <button type="submit" id="btnLoginSubmit" class="btn-submit">Login as Student</button>
+
+                <div class="demo-box">
+                    <p class="demo-title"> Quick Demo Test Credentials:</p>
+                    <div class="demo-actions">
+                        <button type="button" class="demo-btn" id="demoStudentBtn">Fill Demo Student</button>
+                        <button type="button" class="demo-btn" id="demoProfBtn">Fill Demo Professor</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- REGISTER FORM -->
+            <form id="formRegister" class="auth-form" style="display:none;" novalidate>
+                <div class="form-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" placeholder="e.g. Ananya Das" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email Address</label>
+                    <input type="email" id="regEmail" placeholder="e.g. ananya@outr.ac.in" required autocomplete="email">
+                </div>
+
+                <!-- Student specific fields -->
+                <div id="studentFields" class="role-fields">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="regRoll">Roll / Reg Number</label>
+                            <input type="text" id="regRoll" placeholder="e.g. 23MCA45">
+                        </div>
+                        <div class="form-group">
+                            <label for="regProgram">Programme</label>
+                            <select id="regProgram">
+                                <option value="MCA">MCA (2-Year)</option>
+                                <option value="B.Tech CSE">B.Tech Computer Science</option>
+                                <option value="M.Tech CSE">M.Tech Computer Science</option>
+                                <option value="Ph.D">Ph.D Research</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professor specific fields -->
+                <div id="professorFields" class="role-fields" style="display:none;">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="regFacultyId">Faculty ID</label>
+                            <input type="text" id="regFacultyId" placeholder="e.g. FAC-CS-108">
+                        </div>
+                        <div class="form-group">
+                            <label for="regDesignation">Designation</label>
+                            <select id="regDesignation">
+                                <option value="Professor">Professor</option>
+                                <option value="Associate Professor">Associate Professor</option>
+                                <option value="Assistant Professor">Assistant Professor</option>
+                                <option value="Contractual Faculty">Contractual Faculty</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label for="regPass">Password</label>
+                        <input type="password" id="regPass" placeholder="Min. 6 chars" required autocomplete="new-password">
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassConfirm">Confirm Password</label>
+                        <input type="password" id="regPassConfirm" placeholder="Re-enter password" required autocomplete="new-password">
+                    </div>
+                </div>
+
+                <button type="submit" id="btnRegisterSubmit" class="btn-submit">Register as Student</button>
+            </form>
+
+            <div id="authStatus" role="status" class="auth-status" style="display:none;"></div>
+        </div>
+    </div>
+
+    <!-- ALL NOTICES MODAL (OUTR Official Notice Board View) -->
+    <div id="noticesModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="noticesModalTitle">
+        <div class="modal-card notice-modal-card">
+            <button id="noticesModalClose" class="modal-close" type="button" aria-label="Close dialog">&times;</button>
+            <div class="modal-header">
+                <span class="eyebrow">OUTR Official Announcements</span>
+                <h3 id="noticesModalTitle">Department Notice Board</h3>
+                <p class="modal-desc">Latest circulars, examination notifications, and departmental events.</p>
+            </div>
+            
+            <div class="notice-filter-tabs">
+                <button type="button" class="n-filter-btn active" data-filter="all">All Notices</button>
+                <button type="button" class="n-filter-btn" data-filter="Exams">Exams</button>
+                <button type="button" class="n-filter-btn" data-filter="Events">Events</button>
+                <button type="button" class="n-filter-btn" data-filter="Placements">Placements</button>
+                <button type="button" class="n-filter-btn" data-filter="Academic">Academic</button>
+            </div>
+
+            <ul id="noticesFullList" class="notices-modal-list"></ul>
+        </div>
+    </div>
+
+    <button id="toTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

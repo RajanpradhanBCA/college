@@ -1,0 +1,605 @@
+{
+  "uni": {
+    "en": "Odisha University of Technology and Research",
+    "or": "ଓଡ଼ିଶା ପ୍ରଯୁକ୍ତି ଓ ଗବେଷଣା ବିଶ୍ୱବିଦ୍ୟାଳୟ",
+    "tag": "Formerly CET Bhubaneswar",
+    "site": "https://www.outr.ac.in/"
+  },
+  "school": {
+    "established": 1993,
+    "formerly": "Department of Computer Science and Application",
+    "about": "The School of Computer Sciences was established in 1993 as the Department of Computer Science and Application and is one of the oldest schools of the university. It offers courses from B.Tech and M.Tech to MCA, plus a Ph.D. programme. Its faculty are noted for publications in neural networks, pattern recognition and image processing, and the school has sophisticated laboratories. Alumni work in software development, banking, academia and entrepreneurship.",
+    "hod": {
+      "name": "Dr. Ranjan Kumar Dash",
+      "designation": "Professor & Head of the School",
+      "email": "rkdash@outr.ac.in",
+      "phone": "9437360517"
+    },
+    "vision": "To achieve technical excellence in computer science and information technology through research and development that produces quality technocrats.",
+    "mission": [
+      "Provide quality computer science education and a better learning environment.",
+      "Develop computer scientists and IT professionals with creative, innovative skills.",
+      "Offer a platform for addressing societal and industry problems.",
+      "Build research and development teams spanning faculty and students."
+    ],
+    "contact": {
+      "address": "Techno Campus, Mahalaxmi Vihar, Ghatikia, Bhubaneswar - 751 029, Odisha",
+      "phone": "0674-2386075",
+      "email": "info@outr.ac.in",
+      "website": "https://www.outr.ac.in/school-of-computer-sciences"
+    }
+  },
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Jibitesh Mishra",
+      "designation": "Professor",
+      "email": "jmishra@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/dr-jibitesh-mishra-1",
+      "photo": "photos/dr-jibitesh-mishra-1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Ranjan Kumar Dash",
+      "designation": "Professor",
+      "email": "rkdash@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/dr-ranjan-kumar-dash-1",
+      "photo": "photos/dr-ranjan-kumar-dash-1.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Debasis Gountia",
+      "designation": "Associate Professor",
+      "email": "dgountia@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/mr-debasish-gountia",
+      "photo": "photos/mr-debasish-gountia.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Manjit Kumar Nayak",
+      "designation": "Assistant Professor",
+      "email": "manjitcsa@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/manjit-kumar-nayak",
+      "photo": "photos/manjit-kumar-nayak.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Subasish Mohapatra",
+      "designation": "Assistant Professor",
+      "email": "smohapatra@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/subasish-mohapatra",
+      "photo": "photos/subasish-mohapatra.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Ms. Swarna Lata Pati",
+      "designation": "Assistant Professor",
+      "email": "spati@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/ms-swarnalata-pati",
+      "photo": "photos/ms-swarnalata-pati.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Mr. Amrutanshu Pradhan",
+      "designation": "Contractual Faculty",
+      "email": "amrutanshuit@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/mr-amrutanshu-pradhan",
+      "photo": "photos/mr-amrutanshu-pradhan.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Ashis Kumar Mishra",
+      "designation": "Contractual Faculty",
+      "email": "akmishracse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/ashis-kumar-mishra",
+      "photo": "photos/ashis-kumar-mishra.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Chinmayee Pati",
+      "designation": "Contractual Faculty",
+      "email": "chinu2983@gmail.com",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/mrs-chinmayee-pati",
+      "photo": "photos/mrs-chinmayee-pati.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Mr. Debi Prasad Mishra",
+      "designation": "Contractual Faculty",
+      "email": "dpmishrait@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/mr-debi-prasad-mishra",
+      "photo": "photos/mr-debi-prasad-mishra.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Dr. J. Chandrakanta Badajena",
+      "designation": "Contractual Faculty",
+      "email": "chandrakantait@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/mr-j-chandrakanta-badajena",
+      "photo": "photos/mr-j-chandrakanta-badajena.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Jayashree Dev",
+      "designation": "Contractual Faculty",
+      "email": "jdevit@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/ms-jayashree-dev",
+      "photo": "photos/ms-jayashree-dev.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Dr. Jyotirmayee Rautaray",
+      "designation": "Contractual Faculty",
+      "email": "jroutraycse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/jyotirumayee-routray",
+      "photo": "photos/jyotirumayee-routray.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Manoranjan Panda",
+      "designation": "Contractual Faculty",
+      "email": "mpanda@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/manoranjan-panda",
+      "photo": "photos/manoranjan-panda.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Dr. Meenakshi Pant",
+      "designation": "Contractual Faculty",
+      "email": "mpantcse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/meenakshi-pant",
+      "photo": "photos/meenakshi-pant.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Dr. Pranati Mishra",
+      "designation": "Contractual Faculty",
+      "email": "pranatimishracse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/pranati-mishra",
+      "photo": "photos/pranati-mishra.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Dr. Rajalaxmi Padhy",
+      "designation": "Contractual Faculty",
+      "email": "rpadhyit@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/ms-rajalaxmi-padhy",
+      "photo": "photos/ms-rajalaxmi-padhy.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Rojalin Mallick",
+      "designation": "Contractual Faculty",
+      "email": "csarojalin@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/rojalin-mallick",
+      "photo": "photos/rojalin-mallick.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Dr. Sanjit Kumar Dash",
+      "designation": "Contractual Faculty",
+      "email": "skdash@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/dr-sanjit-kumar-dash",
+      "photo": "photos/dr-sanjit-kumar-dash.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Dr. Sanjukta Mohanty",
+      "designation": "Contractual Faculty",
+      "email": "smohantycse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/sanjukta-mohanty",
+      "photo": "photos/sanjukta-mohanty.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Santosh Kumar Maharana",
+      "designation": "Contractual Faculty",
+      "email": "skm.gec@gmail.com",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/santosh-kumar-maharana",
+      "photo": "photos/santosh-kumar-maharana.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Dr. Stithapragyan Mohanty",
+      "designation": "Contractual Faculty",
+      "email": "sthitapragyanit@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/dr-stithapragyan-mohanty",
+      "photo": "photos/dr-stithapragyan-mohanty.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Dr. Subhadarshini Mohanty",
+      "designation": "Contractual Faculty",
+      "email": "sdmohantycse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/dr-subhadarshini-mohanty",
+      "photo": "photos/dr-subhadarshini-mohanty.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Dr. Subhalaxmi Das",
+      "designation": "Contractual Faculty",
+      "email": "sdascse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/subhalaxmi-das",
+      "photo": "photos/subhalaxmi-das.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Susmita Pal",
+      "designation": "Contractual Faculty",
+      "email": "csaspal@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/susmita-pal",
+      "photo": "photos/susmita-pal.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Ms. Swati Lipsa",
+      "designation": "Contractual Faculty",
+      "email": "slipsait@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/ms-swati-lipsa",
+      "photo": "photos/ms-swati-lipsa.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Tapas Kumar Choudhury",
+      "designation": "Contractual Faculty",
+      "email": "tkchoudhurycse@outr.ac.in",
+      "profile": "https://www.outr.ac.in/school-of-computer-sciences/faculty/tapas-kumar-choudhury",
+      "photo": "photos/tapas-kumar-choudhury.jpg"
+    }
+  ],
+  "programmes": [
+    {
+      "level": "UG",
+      "name": "B.Tech (Computer Science / IT)"
+    },
+    {
+      "level": "PG",
+      "name": "MCA - Master of Computer Applications"
+    },
+    {
+      "level": "PG",
+      "name": "M.Tech"
+    },
+    {
+      "level": "Ph.D",
+      "name": "Ph.D. in Computer Sciences"
+    }
+  ],
+  "_note_courses": "SAMPLE list - replace with your MCA syllabus (see https://www.outr.ac.in/syllabus-1)",
+  "courses": [
+    {
+      "code": "MCA101",
+      "title": "Programming language in C and C++",
+      "semester": 1,
+      "type": "Programming",
+      "credits": 4
+    },
+    {
+      "code": "MCA102",
+      "title": "Web Developement Technology",
+      "semester": 1,
+      "type": "Database",
+      "credits": 4
+    },
+    {
+      "code": "MCA103",
+      "title": "MME",
+      "semester": 1,
+      "type": "OperatingSystems",
+      "credits": 3
+    },
+    {
+      "code": "MCA201",
+      "title": "RM and IPR",
+      "semester": 1,
+      "type": "ComputerNetworks",
+      "credits": 3
+    },
+    {
+      "code": "MCA202",
+      "title": "COA",
+      "semester": 1,
+      "type": "SoftwareEngineering",
+      "credits": 3
+    },
+    {
+      "code": "MCA203",
+      "title": "Web Technologies",
+      "semester": 2,
+      "type": "WebDevelopment",
+      "credits": 4
+    },
+    {
+      "code": "MCA301",
+      "title": "Research Methodology & IPR",
+      "semester": 3,
+      "type": "Research",
+      "credits": 3
+    },
+    {
+      "code": "MCA302",
+      "title": "Java and Object Oriented Programming",
+      "semester": 3,
+      "type": "Programming",
+      "credits": 4
+    }
+  ],
+  "schoolMenu": [
+    {
+      "t": "About",
+      "h": "#about"
+    },
+    {
+      "t": "Programmes",
+      "h": "#programmes"
+    },
+    {
+      "t": "Syllabus",
+      "h": "#syllabus"
+    },
+    {
+      "t": "Faculty",
+      "h": "#people"
+    },
+    {
+      "t": "Explore",
+      "h": "#explore"
+    },
+    {
+      "t": "Recruiters",
+      "h": "#recruiters"
+    },
+    {
+      "t": "Contact",
+      "h": "#contact"
+    }
+  ],
+  "hero": [
+    {
+      "eyebrow": "OUTR, Bhubaneswar",
+      "h": "School of Computer Sciences",
+      "p": "One of the oldest schools of the university, teaching and researching computing since 1993.",
+      "a": {
+        "t": "Explore Programmes",
+        "h": "#programmes"
+      },
+      "b": {
+        "t": "Meet the Faculty",
+        "h": "#people"
+      }
+    },
+    {
+      "eyebrow": "B.Tech  |  M.Tech  |  MCA  |  Ph.D.",
+      "h": "From first year to doctorate",
+      "p": "Neural networks, pattern recognition, image processing and sophisticated laboratories.",
+      "a": {
+        "t": "View Syllabus",
+        "h": "#syllabus"
+      },
+      "b": {
+        "t": "About the School",
+        "h": "#about"
+      }
+    },
+    {
+      "eyebrow": "NAAC A  |  NIRF 151-200  |  NBA  |  AICTE",
+      "h": "Recognised for quality",
+      "p": "Alumni work in software development, banking, academia and entrepreneurship.",
+      "a": {
+        "t": "View Programmes",
+        "h": "#programmes"
+      },
+      "b": {
+        "t": "Contact Us",
+        "h": "#contact"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "label": "Faculty Members",
+      "value": 27,
+      "suffix": "",
+      "icon": "people"
+    },
+    {
+      "label": "Programmes",
+      "value": 4,
+      "suffix": "",
+      "icon": "book"
+    },
+    {
+      "label": "Established",
+      "value": 1993,
+      "suffix": "",
+      "plain": true,
+      "icon": "calendar"
+    },
+    {
+      "label": "Years of Excellence",
+      "value": 33,
+      "suffix": "+",
+      "icon": "award"
+    }
+  ],
+  "desk": [
+    {
+      "name": "Dr. Ranjan Kumar Dash",
+      "role": "Head, School of Computer Sciences",
+      "u": "https://www.outr.ac.in/school-of-computer-sciences",
+      "photo": "photos/dr-ranjan-kumar-dash-1.jpg"
+    },
+    {
+      "name": "Prof. Bibhuti Bhusan Biswal",
+      "role": "Vice Chancellor, OUTR",
+      "u": "https://www.outr.ac.in/"
+    },
+    {
+      "name": "Shri Brajmohan Ram",
+      "role": "Chancellor, OUTR",
+      "u": "https://www.outr.ac.in/"
+    }
+  ],
+  "values": [
+    {
+      "n": "01",
+      "t": "Mission",
+      "h": "Empowering Minds, Shaping the Future"
+    },
+    {
+      "n": "02",
+      "t": "Vision",
+      "h": "Technical excellence in computer science and IT"
+    },
+    {
+      "n": "03",
+      "t": "Core Values",
+      "h": "Principles That Define Us"
+    },
+    {
+      "n": "04",
+      "t": "Goals",
+      "h": "Strategic Objectives & Outcomes"
+    }
+  ],
+  "explore": [
+    {
+      "t": "Publications",
+      "d": "Research papers by the school's faculty."
+    },
+    {
+      "t": "Patents",
+      "d": "Patents filed and granted."
+    },
+    {
+      "t": "Research Groups",
+      "d": "Neural networks, pattern recognition, image processing."
+    },
+    {
+      "t": "Ph.D. Students",
+      "d": "Doctoral scholars of the school."
+    },
+    {
+      "t": "Events",
+      "d": "Seminars, workshops and fests."
+    },
+    {
+      "t": "Gallery",
+      "d": "Photos from the campus and the school."
+    }
+  ],
+  "recruiters": [
+    "TCS",
+    "Infosys",
+    "Wipro",
+    "HCL Tech"
+  ],
+  "govLinks": [
+    "Government of Odisha",
+    "SDTE",
+    "AICTE",
+    "NAAC",
+    "NBA",
+    "NIRF",
+    "UGC"
+  ],
+  "importantPortals": [
+    "Fee Payment",
+    "Placement Cell",
+    "Alumni Portal",
+    "Convocation 2025",
+    "Tenders",
+    "Anti-Ragging",
+    "Grievance Cell",
+    "Hostel Information"
+  ],
+  "footer": {
+    "about": "Odisha University of Technology and Research, formerly CET Bhubaneswar.",
+    "cols": [
+      {
+        "h": "Academics",
+        "links": [
+          "Schools / Departments",
+          "Programmes",
+          "Syllabus",
+          "Academic Calendar"
+        ]
+      },
+      {
+        "h": "Administration",
+        "links": [
+          "Vice Chancellor's Desk",
+          "Deans",
+          "HODs",
+          "Committees"
+        ]
+      },
+      {
+        "h": "Resources",
+        "links": [
+          "Results",
+          "Fee Structure",
+          "Hostel",
+          "Careers"
+        ]
+      }
+    ],
+    "social": [
+      "Facebook",
+      "X",
+      "Instagram",
+      "LinkedIn",
+      "YouTube"
+    ]
+  },
+  "notices": [
+    {
+      "id": 1,
+      "title": "End Semester Examination 2026 Schedule for MCA & B.Tech Programmes published",
+      "date": "24 Nov 2026",
+      "tag": "Exams",
+      "isNew": true,
+      "link": "https://www.outr.ac.in/"
+    },
+    {
+      "id": 2,
+      "title": "OUTR Hackathon 2026 registration open for School of Computer Sciences students",
+      "date": "22 Nov 2026",
+      "tag": "Events",
+      "isNew": true,
+      "link": "#explore"
+    },
+    {
+      "id": 3,
+      "title": "Campus Placement Drive 2026: TCS, Infosys & Wipro shortlisting started",
+      "date": "20 Nov 2026",
+      "tag": "Placements",
+      "isNew": false,
+      "link": "#recruiters"
+    },
+    {
+      "id": 4,
+      "title": "National Research Conclave 2026: Call for Papers in Neural Networks & AI",
+      "date": "18 Nov 2026",
+      "tag": "Academic",
+      "isNew": false,
+      "link": "https://www.outr.ac.in/"
+    },
+    {
+      "id": 5,
+      "title": "Approved Syllabus structure for MCA & B.Tech 2026 available on official portal",
+      "date": "15 Nov 2026",
+      "tag": "Academic",
+      "isNew": false,
+      "link": "#syllabus"
+    },
+    {
+      "id": 6,
+      "title": "Registration for 2nd & 4th Semester Electives (Cloud Computing, Cyber Security)",
+      "date": "12 Nov 2026",
+      "tag": "Exams",
+      "isNew": false,
+      "link": "#programmes"
+    }
+  ]
+}
